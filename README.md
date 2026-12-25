@@ -20,7 +20,7 @@ The code and data are private, so this table shows what each system does and how
 | **Order Studio** | Turns a PDF or scan into an editable production order that a person reviews. | PDF text extraction, OCR, review step before export |
 | **HR screening** | Compares resumes with a job description and shows the evidence. HR makes the decision. | Evidence kept separate from the score; old results marked stale when inputs change |
 | **Solar data** | Collects generation readings from 75 plants. | Automated collection by plant and date, with gaps shown |
-| **Glass Academy** | Trains staff in English, Hindi and Hinglish. [Open it](https://birkan-hr-workflow.openanalyst.com/glass-training-module) | Interactive web course with saved progress |
+| **Glass Academy** | Trains staff in English, Hindi and Hinglish. | Interactive web course with saved progress |
 
 ### Design rules I follow
 
