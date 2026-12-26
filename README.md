@@ -1,8 +1,14 @@
 <a href="https://mohammed-ghanim-siddiqui.github.io/"><img src="assets/portfolio.webp" width="100%" alt="The home page of my portfolio, with sheets of paper that move into a project index"></a>
 
-I'm Ghanim, a forward deployed AI engineer based in New Delhi. Since May 2026 I have been the only engineer on OpenAnalyst's project with **Birkan Engineering**, a glass and solar manufacturer. I've built and support more than **30 internal tools** for their sales, plant, HR and solar teams, and produced over **160 marketing films**. Before that I taught data science, with **1,800+ live sessions**.
+I'm Ghanim, a forward deployed AI engineer based in New Delhi. Since May 2026 I have been the only engineer on OpenAnalyst's project with **Birkan Engineering**, a glass and solar manufacturer. I've built and support more than **30 internal tools** for their railway, sales, plant, HR and solar teams, and produced over **160 marketing films**. Before that I taught data science, with **1,800+ live sessions**.
 
 **[Portfolio](https://mohammed-ghanim-siddiqui.github.io/)** &nbsp; [CV](https://mohammed-ghanim-siddiqui.github.io/cv.pdf) &nbsp; [LinkedIn](https://www.linkedin.com/in/mohammed-ghanim-siddiqui-/) &nbsp; [LeetCode](https://leetcode.com/u/MOHAMMED-GHANIM-SIDDIQUI/) &nbsp; [Email](mailto:mgs18112001@gmail.com)
+
+## Railway Invoice Register
+
+Birkan makes window glass for Indian Railways, and its railway invoices and payments were kept in handwritten books. I moved four financial years of them into one online register, with 1,577 invoices and 2,214 payment entries. This recording shows the actual app with sample invoices. [Watch the full version on my portfolio](https://mohammed-ghanim-siddiqui.github.io/#railway).
+
+<a href="https://mohammed-ghanim-siddiqui.github.io/#railway"><img src="assets/railway-register.webp" width="100%" alt="A recording of the railway invoice register with sample data: an invoice is added from its PDF, a warranty claim is followed, and the auditor checks the entry"></a>
 
 ## Projects
 
@@ -23,6 +29,8 @@ The [case studies](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/b
 
 | Tool | Status |
 | --- | --- |
+| [Railway invoice register](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#railway-invoice-register) | 1,577 invoices and 2,214 payment entries from four years |
+| [Railway inspection reports](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#railway-inspection-reports) | Nine report formats, 192 reports in the first checked batch |
 | [WhatsApp outreach](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#whatsapp-outreach) | 4,200+ messages sent, 2,200+ delivered |
 | [Gate attendance](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#gate-attendance) | 102 workers, 3,600+ entries and exits, 136 automated tests |
 | [Order Studio](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#order-studio) | Prepares production orders from PDFs and scans for approval |
