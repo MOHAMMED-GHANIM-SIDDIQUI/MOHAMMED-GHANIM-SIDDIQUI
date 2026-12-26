@@ -1,29 +1,30 @@
-<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/hero-tall-dark.svg"><source media="(max-width: 600px)" srcset="assets/hero-tall-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-wide-dark.svg"><img src="assets/hero-wide-light.svg" width="100%" alt="Mohammed Ghanim Siddiqui, Forward Deployed AI Engineer. I work inside a factory and replace manual work with AI tools."></picture>
+<a href="https://mohammed-ghanim-siddiqui.github.io/"><img src="assets/portfolio.webp" width="100%" alt="Mohammed Ghanim Siddiqui. Sheets of paper fall into a pile, then fly into a sorted index of my work"></a>
 
-I am the only engineer on AI and automation at **Birkan Engineering**, a glass and solar manufacturer. I sit with the people doing the work, find the step that wastes their day, and build the tool that removes it. Then I test it, launch it and train the team. More than 30 tools since May 2026.
+I take manual work off people's desks and build the AI that does it. Since May 2026 I have been the only engineer on AI and automation at **Birkan Engineering**, a glass and solar manufacturer: more than 30 tools, from the first conversation with the team to launch and training. Before that I taught 1,800+ live lessons in data science.
 
-**[Open my portfolio](https://mohammed-ghanim-siddiqui.github.io/)** &nbsp; [LinkedIn](https://www.linkedin.com/in/mohammed-ghanim-siddiqui-/) &nbsp; [LeetCode](https://leetcode.com/u/MOHAMMED-GHANIM-SIDDIQUI/) &nbsp; [Email](mailto:mgs18112001@gmail.com)
-
-<a href="https://mohammed-ghanim-siddiqui.github.io/"><img src="assets/portfolio.webp" width="100%" alt="My portfolio: a sheet of glass bends the letters of my name, is cut into eight tinted panes, and comes back together at night as a lit window"></a>
+**[Open my portfolio](https://mohammed-ghanim-siddiqui.github.io/)** &nbsp; [CV](https://mohammed-ghanim-siddiqui.github.io/cv.pdf) &nbsp; [LinkedIn](https://www.linkedin.com/in/mohammed-ghanim-siddiqui-/) &nbsp; [LeetCode](https://leetcode.com/u/MOHAMMED-GHANIM-SIDDIQUI/) &nbsp; [Email](mailto:mgs18112001@gmail.com)
 
 ## Eight projects you can try now
 
 Each has a live page, tests and made-up data. The factory's own code is private, so these are fresh, smaller versions of the ideas behind it.
 
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/glass-cut-planner"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/glass-cut-planner/main/images/header-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/glass-cut-planner/main/images/header-light.svg" width="420" alt="Glass cut planner: cut an order with less waste"></picture></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/gate-ledger"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/gate-ledger/main/images/header-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/gate-ledger/main/images/header-light.svg" width="420" alt="Gate ledger: attendance on a broken network"></picture></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/whatsapp-sender-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/whatsapp-sender-guard/main/images/header-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/whatsapp-sender-guard/main/images/header-light.svg" width="420" alt="WhatsApp sender guard: never message anyone twice"></picture></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai/main/images/header-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai/main/images/header-light.svg" width="420" alt="Order intake AI: every value traced to its source"></picture></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/solar-gap-finder"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/solar-gap-finder/main/images/header-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/solar-gap-finder/main/images/header-light.svg" width="420" alt="Solar gap finder: a missing reading is not zero"></picture></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/resume-evidence-match"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/resume-evidence-match/main/images/header-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/resume-evidence-match/main/images/header-light.svg" width="420" alt="Resume evidence match: every score shows its proof"></picture></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/lead-audit-desk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/lead-audit-desk/main/images/header-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/lead-audit-desk/main/images/header-light.svg" width="420" alt="Lead audit desk: who was never called?"></picture></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/safe-publish"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/safe-publish/main/images/header-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/safe-publish/main/images/header-light.svg" width="420" alt="Safe publish: nobody should see half a website"></picture></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai/main/images/header-light.svg" width="420" alt="Order Intake AI: Reads a messy order and shows where every value came from."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/whatsapp-sender-guard"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/whatsapp-sender-guard/main/images/header-light.svg" width="420" alt="WhatsApp Sender Guard: Nobody gets the same message twice."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/gate-ledger"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/gate-ledger/main/images/header-light.svg" width="420" alt="Gate Ledger: Attendance that survives a dead signal."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/lead-audit-desk"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/lead-audit-desk/main/images/header-light.svg" width="420" alt="Lead Audit Desk: Finds the customers nobody called back, out of 60,000."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/solar-gap-finder"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/solar-gap-finder/main/images/header-light.svg" width="420" alt="Solar Gap Finder: Knows a broken panel from a missing reading."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/resume-evidence-match"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/resume-evidence-match/main/images/header-light.svg" width="420" alt="Resume Evidence Match: Points at the line that proves each skill."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/safe-publish"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/safe-publish/main/images/header-light.svg" width="420" alt="Safe Publish: Updates a whole website at once, or not at all."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/glass-cut-planner"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/glass-cut-planner/main/images/header-light.svg" width="420" alt="Glass Cut Planner: Cuts more pieces from fewer sheets."></a>
 
-## From first message to certificate
+## On my own time
 
-An order passes six stops. I built tools at every one.
-
-<picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/flow-tall-dark.svg"><source media="(max-width: 600px)" srcset="assets/flow-tall-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/flow-wide-dark.svg"><img src="assets/flow-wide-light.svg" width="100%" alt="Enquiry, quotation, order, plant, dispatch and certificate, with the tools I built at each stop"></picture>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/RAG_MODEL"><img src="assets/rag-light.svg" width="420" alt="Constitution Chatbot: Answers from the Constitution of India, and cites it."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/real-time-img-caption-gen-BLIP"><img src="assets/caption-light.svg" width="420" alt="AI Caption Studio: Describes photos, videos and a live camera out loud."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/Customer-Churn-Dashboard-Streamlit-app"><img src="assets/churndash-light.svg" width="420" alt="Churn Dashboard: Shows which customers are about to leave, and why."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/sarcasm-finder-NLP-PROJECT"><img src="assets/sarcasm-light.svg" width="420" alt="Sarcasm Detector: Knows when “great” does not mean great."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/momentum-adhd-planner"><img src="assets/momentum-light.svg" width="420" alt="Momentum Planner: A calm planner for people with ADHD."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/DAILY-_DSA_Q_LEETCODE"><img src="assets/dsa-light.svg" width="420" alt="A problem a day: 411 days of algorithm practice, with notes."></a>
 
 ## The real tools behind them
 
@@ -63,14 +64,5 @@ More than 100 product films, installation guides and glass explainers, animated 
 ## Before this
 
 - **Product tester and plugin developer, OpenAnalyst.** Traced faults in MCP servers and moved five agent plugins to a new platform.
-- **Data science mentor, 1to10X.** 1,800+ live sessions with learners in the UK and US.
+- **Data science subject matter expert, 1to10X.** 1,800+ live sessions with learners in the UK, the US and beyond.
 - **B.Tech in Industrial IoT**, GGSIPU, 2025.
-
-## More projects
-
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/RAG_MODEL"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rag-dark.svg"><img src="assets/rag-light.svg" width="420" alt="Constitution Q&amp;A: ask the Indian Constitution and see the source"></picture></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/real-time-img-caption-gen-BLIP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/caption-dark.svg"><img src="assets/caption-light.svg" width="420" alt="AI Caption Studio: describes photos, videos and live camera frames"></picture></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/momentum-adhd-planner"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/momentum-dark.svg"><img src="assets/momentum-light.svg" width="420" alt="Momentum planner: realistic days for ADHD minds"></picture></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/customer-intelligence-platform"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/churn-dark.svg"><img src="assets/churn-light.svg" width="420" alt="Customer intelligence: who may leave and why"></picture></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/claims-denials-revenue-cycle-analytics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/claims-dark.svg"><img src="assets/claims-light.svg" width="420" alt="Claims denials: which denied claims to appeal first"></picture></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/DAILY-_DSA_Q_LEETCODE"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dsa-dark.svg"><img src="assets/dsa-light.svg" width="420" alt="Daily DSA journal: notes and code in C++ and Python"></picture></a>
