@@ -31,8 +31,8 @@ The [case studies](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/b
 | --- | --- |
 | [Railway invoice register](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#railway-invoice-register) | 1,577 invoices and 2,214 payment entries from four years |
 | [Railway inspection reports](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#railway-inspection-reports) | Nine report formats, 192 reports in the first checked batch |
-| [WhatsApp outreach](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#whatsapp-outreach) | 4,200+ messages sent, 2,200+ delivered |
-| [Gate attendance](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#gate-attendance) | 102 workers, 3,600+ entries and exits, 136 automated tests |
+| [WhatsApp outreach](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#whatsapp-outreach) | 4,400+ messages sent, 2,300+ delivered |
+| [Gate attendance](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#gate-attendance) | About 100 workers, 3,700+ entries and exits, 136 automated tests |
 | [Order Studio](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#order-studio) | Prepares production orders from PDFs and scans for approval |
 | [Document register](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#document-register) | 414 current documents, 190 automated checks |
 | [Resume screening](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#resume-screening) | 29 of 38 test resumes correct, up from 14 |
