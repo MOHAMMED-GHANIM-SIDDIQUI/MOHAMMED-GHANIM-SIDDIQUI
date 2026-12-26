@@ -74,7 +74,7 @@ I use AI coding agents for most of my development work, and I handle the design,
 ## Background
 
 - **Product Tester and Plugin Developer, OpenAnalyst** (Feb to May 2026). Tested MCP servers and AI agent plugins, and migrated five plugins to a new platform.
-- **Data Science Subject Matter Expert, 1to10X** (Apr 2025 to Jan 2026). Taught 1,800+ live sessions in Python, SQL and machine learning.
+- **Data Science Subject Matter Expert, 1to10x** (Apr 2025 to Jan 2026). Taught 1,800+ live sessions in Python, SQL and machine learning.
 - **Microsoft Certified: Azure AI Fundamentals** (2025)
 - **B.Tech, Industrial Internet of Things**, GGSIPU, Delhi (2025)
 - **LeetCode:** 926 problems solved (157 hard), active on 929 of 939 days since May 2024
