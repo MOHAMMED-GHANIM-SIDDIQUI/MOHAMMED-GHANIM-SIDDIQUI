@@ -2,13 +2,22 @@
 
 I am the only engineer on AI and automation at **Birkan Engineering**, a glass and solar manufacturer. I sit with the people doing the work, find the step that wastes their day, and build the tool that removes it. Then I test it, launch it and train the team. More than 30 tools since May 2026.
 
-**[Try my work live](https://mohammed-ghanim-siddiqui.github.io/factory-systems/)** &nbsp; [LinkedIn](https://www.linkedin.com/in/mohammed-ghanim-siddiqui-/) &nbsp; [LeetCode](https://leetcode.com/u/MOHAMMED-GHANIM-SIDDIQUI/) &nbsp; [Email](mailto:mgs18112001@gmail.com)
+**[Open my portfolio](https://mohammed-ghanim-siddiqui.github.io/)** &nbsp; [LinkedIn](https://www.linkedin.com/in/mohammed-ghanim-siddiqui-/) &nbsp; [LeetCode](https://leetcode.com/u/MOHAMMED-GHANIM-SIDDIQUI/) &nbsp; [Email](mailto:mgs18112001@gmail.com)
 
-## Play with it
+<a href="https://mohammed-ghanim-siddiqui.github.io/"><img src="assets/portfolio.webp" width="100%" alt="My portfolio: a sheet of glass bends the letters of my name, is cut into eight tinted panes, and comes back together at night as a lit window"></a>
 
-The client's code is private, so I rebuilt the core ideas in the open, with tests and made-up data. [See the code](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems).
+## Eight projects you can try now
 
-<a href="https://mohammed-ghanim-siddiqui.github.io/factory-systems/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/demo-dark.gif"><img src="assets/demo.gif" width="100%" alt="Live demos: glass sheets being cut, gate entries surviving a lost network, and 60 messages sent without a repeat"></picture></a>
+Each has a live page, tests and made-up data. The factory's own code is private, so these are fresh, smaller versions of the ideas behind it.
+
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/glass-cut-planner"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/glass-cut-planner/main/images/header-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/glass-cut-planner/main/images/header-light.svg" width="420" alt="Glass cut planner: cut an order with less waste"></picture></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/gate-ledger"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/gate-ledger/main/images/header-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/gate-ledger/main/images/header-light.svg" width="420" alt="Gate ledger: attendance on a broken network"></picture></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/whatsapp-sender-guard"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/whatsapp-sender-guard/main/images/header-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/whatsapp-sender-guard/main/images/header-light.svg" width="420" alt="WhatsApp sender guard: never message anyone twice"></picture></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai/main/images/header-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai/main/images/header-light.svg" width="420" alt="Order intake AI: every value traced to its source"></picture></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/solar-gap-finder"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/solar-gap-finder/main/images/header-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/solar-gap-finder/main/images/header-light.svg" width="420" alt="Solar gap finder: a missing reading is not zero"></picture></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/resume-evidence-match"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/resume-evidence-match/main/images/header-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/resume-evidence-match/main/images/header-light.svg" width="420" alt="Resume evidence match: every score shows its proof"></picture></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/lead-audit-desk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/lead-audit-desk/main/images/header-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/lead-audit-desk/main/images/header-light.svg" width="420" alt="Lead audit desk: who was never called?"></picture></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/safe-publish"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/safe-publish/main/images/header-dark.svg"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/safe-publish/main/images/header-light.svg" width="420" alt="Safe publish: nobody should see half a website"></picture></a>
 
 ## From first message to certificate
 
@@ -16,18 +25,20 @@ An order passes six stops. I built tools at every one.
 
 <picture><source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="assets/flow-tall-dark.svg"><source media="(max-width: 600px)" srcset="assets/flow-tall-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/flow-wide-dark.svg"><img src="assets/flow-wide-light.svg" width="100%" alt="Enquiry, quotation, order, plant, dispatch and certificate, with the tools I built at each stop"></picture>
 
-## What I built
+## The real tools behind them
 
-Pick a pane to read how it works and what I would still improve.
+How each one works in the factory, what it has done so far, and what I would still improve:
 
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#whatsapp-outreach"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-whatsapp-dark.svg"><img src="assets/card-whatsapp-light.svg" width="420" alt="WhatsApp outreach: read the case study"></picture></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#gate-attendance"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-gate-dark.svg"><img src="assets/card-gate-light.svg" width="420" alt="Gate attendance: read the case study"></picture></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#order-studio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-orders-dark.svg"><img src="assets/card-orders-light.svg" width="420" alt="Order Studio: read the case study"></picture></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#document-centre"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-documents-dark.svg"><img src="assets/card-documents-light.svg" width="420" alt="Document centre: read the case study"></picture></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#hiring-desk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hiring-dark.svg"><img src="assets/card-hiring-light.svg" width="420" alt="Hiring desk: read the case study"></picture></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#solar-plant-data"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-solar-dark.svg"><img src="assets/card-solar-light.svg" width="420" alt="Solar plant data: read the case study"></picture></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#lead-audit-desk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-leads-dark.svg"><img src="assets/card-leads-light.svg" width="420" alt="Lead audit desk: read the case study"></picture></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#training-academies"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-training-dark.svg"><img src="assets/card-training-light.svg" width="420" alt="Training academies: read the case study"></picture></a>
+| Tool | So far |
+| --- | --- |
+| [WhatsApp outreach](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#whatsapp-outreach) | 4,200+ messages sent, 2,200+ delivered |
+| [Gate attendance](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#gate-attendance) | 102 workers, 3,600+ entries and exits, 136 tests |
+| [Order Studio](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#order-studio) | PDFs and scans become production orders, and a person approves them |
+| [Document centre](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#document-centre) | 414 current documents, 190 automated checks |
+| [Hiring desk](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#hiring-desk) | Right on 29 of 38 unseen made-up resumes, up from 14 |
+| [Solar plant data](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#solar-plant-data) | 75 plants, 11,097 daily records collected automatically |
+| [Lead audit desk](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#lead-audit-desk) | 60,000 leads checked in about three seconds |
+| [Training academies](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#training-academies) | 68 lessons in glass and solar, in three languages |
 
 ## Films drawn in code
 
