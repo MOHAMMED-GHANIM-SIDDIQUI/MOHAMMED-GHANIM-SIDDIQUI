@@ -1,70 +1,66 @@
-<a href="https://mohammed-ghanim-siddiqui.github.io/"><img src="assets/portfolio.webp" width="100%" alt="Mohammed Ghanim Siddiqui. Sheets of paper fall into a pile, then fly into a sorted index of my work"></a>
+<a href="https://mohammed-ghanim-siddiqui.github.io/"><img src="assets/portfolio.webp" width="100%" alt="The home page of my portfolio, with sheets of paper that move into a project index"></a>
 
-I take manual work off people's desks and build the AI that does it. Since May 2026 I have been the only engineer on AI and automation at **Birkan Engineering**, a glass and solar manufacturer: **30+ tools** and **160+ films**, from the first conversation with the team to launch and training. Before that I taught **1,800+ live lessons** in data science.
+I'm Ghanim, a forward deployed AI engineer based in New Delhi. Since May 2026 I have been the only engineer on OpenAnalyst's project with **Birkan Engineering**, a glass and solar manufacturer. I've built and support more than **30 internal tools** for their sales, plant, HR and solar teams, and produced over **160 marketing films**. Before that I taught data science, with **1,800+ live sessions**.
 
-**[Open my portfolio](https://mohammed-ghanim-siddiqui.github.io/)** &nbsp; [CV](https://mohammed-ghanim-siddiqui.github.io/cv.pdf) &nbsp; [LinkedIn](https://www.linkedin.com/in/mohammed-ghanim-siddiqui-/) &nbsp; [LeetCode](https://leetcode.com/u/MOHAMMED-GHANIM-SIDDIQUI/) &nbsp; [Email](mailto:mgs18112001@gmail.com)
+**[Portfolio](https://mohammed-ghanim-siddiqui.github.io/)** &nbsp; [CV](https://mohammed-ghanim-siddiqui.github.io/cv.pdf) &nbsp; [LinkedIn](https://www.linkedin.com/in/mohammed-ghanim-siddiqui-/) &nbsp; [LeetCode](https://leetcode.com/u/MOHAMMED-GHANIM-SIDDIQUI/) &nbsp; [Email](mailto:mgs18112001@gmail.com)
 
-## Eight projects you can try now
+## Projects
 
-Each has a live page, tests and made-up data. The factory's own code is private, so these are fresh, smaller versions of the ideas behind it.
+Birkan's code is private, so these are smaller public versions of some of the tools, built with sample data. Each one has a live demo and tests.
 
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai/main/images/header-light.svg" width="420" alt="Order Intake AI: Reads a messy order and shows where every value came from."></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/whatsapp-sender-guard"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/whatsapp-sender-guard/main/images/header-light.svg" width="420" alt="WhatsApp Sender Guard: Nobody gets the same message twice."></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/gate-ledger"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/gate-ledger/main/images/header-light.svg" width="420" alt="Gate Ledger: Attendance that survives a dead signal."></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/lead-audit-desk"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/lead-audit-desk/main/images/header-light.svg" width="420" alt="Lead Audit Desk: Finds the customers nobody called back, out of 60,000."></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/solar-gap-finder"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/solar-gap-finder/main/images/header-light.svg" width="420" alt="Solar Gap Finder: Knows a broken panel from a missing reading."></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/resume-evidence-match"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/resume-evidence-match/main/images/header-light.svg" width="420" alt="Resume Evidence Match: Points at the line that proves each skill."></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/safe-publish"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/safe-publish/main/images/header-light.svg" width="420" alt="Safe Publish: Updates a whole website at once, or not at all."></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/glass-cut-planner"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/glass-cut-planner/main/images/header-light.svg" width="420" alt="Glass Cut Planner: Cuts more pieces from fewer sheets."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/order-intake-ai/main/images/header-light.svg" width="420" alt="Order Intake AI. Extracts order lines and links each value to its source."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/whatsapp-sender-guard"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/whatsapp-sender-guard/main/images/header-light.svg" width="420" alt="WhatsApp Sender Guard. Prevents duplicate messages when a request times out."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/gate-ledger"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/gate-ledger/main/images/header-light.svg" width="420" alt="Gate Ledger. Attendance tracking that works offline and syncs later."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/lead-audit-desk"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/lead-audit-desk/main/images/header-light.svg" width="420" alt="Lead Audit Desk. Checks 60,000 sales leads for missed follow-ups."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/solar-gap-finder"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/solar-gap-finder/main/images/header-light.svg" width="420" alt="Solar Gap Finder. Separates real plant faults from missing readings."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/resume-evidence-match"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/resume-evidence-match/main/images/header-light.svg" width="420" alt="Resume Evidence Match. Matches resumes to a job and shows the supporting lines."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/safe-publish"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/safe-publish/main/images/header-light.svg" width="420" alt="Safe Publish. Publishes a website in one step, with rollback."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/glass-cut-planner"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/glass-cut-planner/main/images/header-light.svg" width="420" alt="Glass Cut Planner. Plans how to cut glass orders with less waste."></a>
 
-## 160+ films, no camera
+## Work at Birkan
 
-Product films and explainers for customers who will never visit the factory. I direct Claude, and code draws every frame. These are the newest 45, all playing at once. **[Watch any of them, with sound](https://mohammed-ghanim-siddiqui.github.io/#films)**
+The [case studies](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md) explain how each tool works, the results so far and what I plan to improve.
 
-<a href="https://mohammed-ghanim-siddiqui.github.io/#films"><img src="assets/films.webp" width="100%" alt="Forty-five short films playing side by side: newspaper cut-outs, a burning sun, a cat in a police line-up, breaking glass"></a>
-
-## On my own time
-
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/RAG_MODEL"><img src="assets/rag-light.svg" width="420" alt="Constitution Chatbot: Answers from the Constitution of India, and cites it."></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/real-time-img-caption-gen-BLIP"><img src="assets/caption-light.svg" width="420" alt="AI Caption Studio: Describes photos, videos and a live camera out loud."></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/Customer-Churn-Dashboard-Streamlit-app"><img src="assets/churndash-light.svg" width="420" alt="Churn Dashboard: Shows which customers are about to leave, and why."></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/sarcasm-finder-NLP-PROJECT"><img src="assets/sarcasm-light.svg" width="420" alt="Sarcasm Detector: Knows when “great” does not mean great."></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/momentum-adhd-planner"><img src="assets/momentum-light.svg" width="420" alt="Momentum Planner: A calm planner for people with ADHD."></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/DAILY-_DSA_Q_LEETCODE"><img src="assets/dsa-light.svg" width="420" alt="A problem a day: 926 LeetCode problems solved, and ten days missed in 939."></a>
-
-## The real tools behind them
-
-How each one works in the factory, what it has done so far, and what I would still improve:
-
-| Tool | So far |
+| Tool | Status |
 | --- | --- |
 | [WhatsApp outreach](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#whatsapp-outreach) | 4,200+ messages sent, 2,200+ delivered |
-| [Gate attendance](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#gate-attendance) | 102 workers, 3,600+ entries and exits, 136 tests |
-| [Order Studio](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#order-studio) | PDFs and scans become production orders, and a person approves them |
-| [Document centre](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#document-centre) | 414 current documents, 190 automated checks |
-| [Hiring desk](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#hiring-desk) | Right on 29 of 38 unseen made-up resumes, up from 14 |
-| [Solar plant data](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#solar-plant-data) | 75 plants, 11,097 daily records collected automatically |
-| [Lead audit desk](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#lead-audit-desk) | 60,000 leads checked in about three seconds |
-| [Training academies](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#training-academies) | 68 lessons in glass and solar, in three languages |
+| [Gate attendance](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#gate-attendance) | 102 workers, 3,600+ entries and exits, 136 automated tests |
+| [Order Studio](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#order-studio) | Prepares production orders from PDFs and scans for approval |
+| [Document register](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#document-register) | 414 current documents, 190 automated checks |
+| [Resume screening](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#resume-screening) | 29 of 38 test resumes correct, up from 14 |
+| [Solar data](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#solar-data) | 75 plants, 11,097 daily records collected automatically |
+| [Lead audit](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#lead-audit) | Checks 60,000 leads in about three seconds |
+| [Training academies](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#training-academies) | 68 lessons in English, Hindi and Hinglish |
 
-## How I build
+## Marketing films
 
-- **A person approves anything that matters.** Tools prepare and check. People decide.
-- **Unclear is not a yes.** If a message may have gone out, it is not sent again.
-- **A gap is shown as a gap.** Missing data never becomes a zero.
-- **Corrections are added, not overwritten.** The original record stays.
-- **AI coding agents write much of the code.** I direct them, test the result and answer for it.
+These are the 45 most recent films I made for Birkan. They are produced in code with Claude, including the sound. [Watch them on my portfolio](https://mohammed-ghanim-siddiqui.github.io/#films).
+
+<a href="https://mohammed-ghanim-siddiqui.github.io/#films"><img src="assets/films.webp" width="100%" alt="Frames from 45 short marketing films playing side by side"></a>
+
+## Personal projects
+
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/RAG_MODEL"><img src="assets/rag-light.svg" width="420" alt="Constitution Chatbot. Question answering on the Constitution of India, with sources."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/real-time-img-caption-gen-BLIP"><img src="assets/caption-light.svg" width="420" alt="AI Caption Studio. Spoken captions for photos, videos and a live camera."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/Customer-Churn-Dashboard-Streamlit-app"><img src="assets/churndash-light.svg" width="420" alt="Churn Dashboard. Customer churn analysis with Python and Streamlit."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/sarcasm-finder-NLP-PROJECT"><img src="assets/sarcasm-light.svg" width="420" alt="Sarcasm Detector. Classifies text as sarcastic or not."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/momentum-adhd-planner"><img src="assets/momentum-light.svg" width="420" alt="Momentum Planner. A daily planner designed for people with ADHD."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/DAILY-_DSA_Q_LEETCODE"><img src="assets/dsa-light.svg" width="420" alt="LeetCode solutions. Notes and solutions from my daily practice."></a>
+
+## Skills
 
 | Area | Tools |
 | --- | --- |
-| **Automation** | n8n, WhatsApp Cloud API, Meta and Instagram, Google Apps Script, REST and webhooks |
-| **AI** | Claude Code, Codex, MCP and agent plugins, RAG with LangChain and FAISS, OCR |
-| **Code and data** | JavaScript, Python, SQL, C++, scikit-learn, Power BI, Tableau |
+| **AI** | LLMs, AI agents, RAG (LangChain, FAISS), MCP, prompt engineering, Claude Code, Codex, OCR |
+| **Automation** | n8n, WhatsApp Cloud API, Meta and Instagram, Google Apps Script, REST APIs, webhooks |
+| **Programming and data** | Python, JavaScript, SQL, C++, pandas, scikit-learn, Power BI, Tableau |
 
-## Before this
+I use AI coding agents for most of my development work, and I handle the design, testing and rollout myself.
 
-- **Product tester and plugin developer, OpenAnalyst.** Traced faults in MCP servers and moved five agent plugins to a new platform.
-- **Data science subject matter expert, 1to10X.** 1,800+ live sessions with learners in the UK, the US and beyond.
-- **Microsoft Certified: Azure AI Fundamentals**, 2025.
-- **B.Tech in Industrial IoT**, GGSIPU, 2025.
-- **LeetCode:** 926 problems solved, 157 of them hard. Active on 929 of the 939 days since 31 May 2024.
+## Background
+
+- **Product Tester and Plugin Developer, OpenAnalyst** (Feb to May 2026). Tested MCP servers and AI agent plugins, and migrated five plugins to a new platform.
+- **Data Science Subject Matter Expert, 1to10X** (Apr 2025 to Jan 2026). Taught 1,800+ live sessions in Python, SQL and machine learning.
+- **Microsoft Certified: Azure AI Fundamentals** (2025)
+- **B.Tech, Industrial Internet of Things**, GGSIPU, Delhi (2025)
+- **LeetCode:** 926 problems solved (157 hard), active on 929 of 939 days since May 2024
