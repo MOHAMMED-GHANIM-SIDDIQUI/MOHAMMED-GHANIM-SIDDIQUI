@@ -46,7 +46,7 @@ An internal page where Birkan's staff search 223 films, flyers and print files, 
 
 ## Personal projects
 
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/RAG_MODEL"><img src="assets/rag-light.svg" width="420" alt="Constitution Chatbot. Question answering on the Constitution of India, with sources."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/constitution-rag-chatbot"><img src="assets/rag-light.svg" width="420" alt="Constitution Chatbot. Question answering on the Constitution of India, with sources."></a>
 <a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/real-time-img-caption-gen-BLIP"><img src="assets/caption-light.svg" width="420" alt="AI Caption Studio. Spoken captions for photos, videos and a live camera."></a>
 <a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/Customer-Churn-Dashboard-Streamlit-app"><img src="assets/churndash-light.svg" width="420" alt="Churn Dashboard. Customer churn analysis with Python and Streamlit."></a>
 <a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/sarcasm-finder-NLP-PROJECT"><img src="assets/sarcasm-light.svg" width="420" alt="Sarcasm Detector. Classifies text as sarcastic or not."></a>
