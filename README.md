@@ -1,6 +1,6 @@
 <a href="https://mohammed-ghanim-siddiqui.github.io/"><img src="assets/portfolio.webp" width="100%" alt="Mohammed Ghanim Siddiqui. Sheets of paper fall into a pile, then fly into a sorted index of my work"></a>
 
-I take manual work off people's desks and build the AI that does it. Since May 2026 I have been the only engineer on AI and automation at **Birkan Engineering**, a glass and solar manufacturer: more than 30 tools, from the first conversation with the team to launch and training. Before that I taught 1,800+ live lessons in data science.
+I take manual work off people's desks and build the AI that does it. Since May 2026 I have been the only engineer on AI and automation at **Birkan Engineering**, a glass and solar manufacturer: **30+ tools** and **160+ films**, from the first conversation with the team to launch and training. Before that I taught **1,800+ live lessons** in data science.
 
 **[Open my portfolio](https://mohammed-ghanim-siddiqui.github.io/)** &nbsp; [CV](https://mohammed-ghanim-siddiqui.github.io/cv.pdf) &nbsp; [LinkedIn](https://www.linkedin.com/in/mohammed-ghanim-siddiqui-/) &nbsp; [LeetCode](https://leetcode.com/u/MOHAMMED-GHANIM-SIDDIQUI/) &nbsp; [Email](mailto:mgs18112001@gmail.com)
 
@@ -17,6 +17,12 @@ Each has a live page, tests and made-up data. The factory's own code is private,
 <a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/safe-publish"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/safe-publish/main/images/header-light.svg" width="420" alt="Safe Publish: Updates a whole website at once, or not at all."></a>
 <a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/glass-cut-planner"><img src="https://raw.githubusercontent.com/MOHAMMED-GHANIM-SIDDIQUI/glass-cut-planner/main/images/header-light.svg" width="420" alt="Glass Cut Planner: Cuts more pieces from fewer sheets."></a>
 
+## 160+ films, no camera
+
+Product films and explainers for customers who will never visit the factory. I direct Claude, and code draws every frame. These are the newest 45, all playing at once. **[Watch any of them, with sound](https://mohammed-ghanim-siddiqui.github.io/#films)**
+
+<a href="https://mohammed-ghanim-siddiqui.github.io/#films"><img src="assets/films.webp" width="100%" alt="Forty-five short films playing side by side: newspaper cut-outs, a burning sun, a cat in a police line-up, breaking glass"></a>
+
 ## On my own time
 
 <a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/RAG_MODEL"><img src="assets/rag-light.svg" width="420" alt="Constitution Chatbot: Answers from the Constitution of India, and cites it."></a>
@@ -24,7 +30,7 @@ Each has a live page, tests and made-up data. The factory's own code is private,
 <a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/Customer-Churn-Dashboard-Streamlit-app"><img src="assets/churndash-light.svg" width="420" alt="Churn Dashboard: Shows which customers are about to leave, and why."></a>
 <a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/sarcasm-finder-NLP-PROJECT"><img src="assets/sarcasm-light.svg" width="420" alt="Sarcasm Detector: Knows when “great” does not mean great."></a>
 <a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/momentum-adhd-planner"><img src="assets/momentum-light.svg" width="420" alt="Momentum Planner: A calm planner for people with ADHD."></a>
-<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/DAILY-_DSA_Q_LEETCODE"><img src="assets/dsa-light.svg" width="420" alt="A problem a day: 411 days of algorithm practice, with notes."></a>
+<a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/DAILY-_DSA_Q_LEETCODE"><img src="assets/dsa-light.svg" width="420" alt="A problem a day: 926 LeetCode problems solved, and ten days missed in 939."></a>
 
 ## The real tools behind them
 
@@ -40,12 +46,6 @@ How each one works in the factory, what it has done so far, and what I would sti
 | [Solar plant data](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#solar-plant-data) | 75 plants, 11,097 daily records collected automatically |
 | [Lead audit desk](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#lead-audit-desk) | 60,000 leads checked in about three seconds |
 | [Training academies](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#training-academies) | 68 lessons in glass and solar, in three languages |
-
-## Films drawn in code
-
-More than 100 product films, installation guides and glass explainers, animated in code with Claude.
-
-<img src="assets/films.webp" width="100%" alt="Four film frames: solar panels going up on a factory roof, an insulated glass unit taken apart, the stress inside a drop of toughened glass, and a sliding partition being opened">
 
 ## How I build
 
@@ -65,4 +65,6 @@ More than 100 product films, installation guides and glass explainers, animated 
 
 - **Product tester and plugin developer, OpenAnalyst.** Traced faults in MCP servers and moved five agent plugins to a new platform.
 - **Data science subject matter expert, 1to10X.** 1,800+ live sessions with learners in the UK, the US and beyond.
+- **Microsoft Certified: Azure AI Fundamentals**, 2025.
 - **B.Tech in Industrial IoT**, GGSIPU, 2025.
+- **LeetCode:** 926 problems solved, 157 of them hard. Active on 929 of the 939 days since 31 May 2024.
