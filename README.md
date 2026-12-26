@@ -38,6 +38,12 @@ These are the 45 most recent films I made for Birkan. They are produced in code 
 
 <a href="https://mohammed-ghanim-siddiqui.github.io/#films"><img src="assets/films.webp" width="100%" alt="Frames from 45 short marketing films playing side by side"></a>
 
+## Marketing desk
+
+An internal page where Birkan's staff search 223 films, flyers and print files, and send one to a customer with a prepared WhatsApp message. The tool is private, so this is a short walkthrough of the actual screens. [See it on my portfolio](https://mohammed-ghanim-siddiqui.github.io/#marketing-desk).
+
+<a href="https://mohammed-ghanim-siddiqui.github.io/#marketing-desk"><img src="assets/marketing-desk.webp" width="100%" alt="A walkthrough of the marketing desk: a search in Hinglish, three customer questions with their replies, and the full library"></a>
+
 ## Personal projects
 
 <a href="https://github.com/MOHAMMED-GHANIM-SIDDIQUI/RAG_MODEL"><img src="assets/rag-light.svg" width="420" alt="Constitution Chatbot. Question answering on the Constitution of India, with sources."></a>
