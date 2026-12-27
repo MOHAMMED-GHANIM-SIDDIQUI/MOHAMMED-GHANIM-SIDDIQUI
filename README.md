@@ -6,13 +6,13 @@ I'm Ghanim, a forward deployed AI engineer based in New Delhi. Since May 2026 I 
 
 ## Railway Invoice Register
 
-Birkan makes window glass for Indian Railways, and its railway invoices and payments were kept in handwritten books. I moved four financial years of them into one online register, with 1,577 invoices and 2,214 payment entries. This recording shows the actual app with sample invoices. [Watch the full version on my portfolio](https://mohammed-ghanim-siddiqui.github.io/#railway).
+Birkan makes window glass for Indian Railways, and its railway invoices and payments were kept in three handwritten registers. I moved four financial years of them into one online register, with 1,577 invoices and 2,214 payment entries. Finding a pending payment used to take about half a day, and now takes about a minute. This recording shows the actual app with sample invoices. [Watch the full version on my portfolio](https://mohammed-ghanim-siddiqui.github.io/#railway).
 
 <a href="https://mohammed-ghanim-siddiqui.github.io/#railway"><img src="assets/railway-register.webp" width="100%" alt="A recording of the railway invoice register with sample data: an invoice is added from its PDF, a warranty claim is followed, and the auditor checks the entry"></a>
 
 ## Production Command Center
 
-A live dashboard for the glass factory. It reads three Google Sheets workbooks every ten minutes, lists the priorities for the day, and points out late orders and missing reports. This recording shows the actual dashboard with sample data. [Watch the full version on my portfolio](https://mohammed-ghanim-siddiqui.github.io/#command-center).
+A live dashboard for the glass factory. It reads three Google Sheets workbooks every ten minutes, lists the priorities for the day, and points out late orders and missing reports. The managing director, executive director and general manager open it every day. This recording shows the actual dashboard with sample data. [Watch the full version on my portfolio](https://mohammed-ghanim-siddiqui.github.io/#command-center).
 
 <a href="https://mohammed-ghanim-siddiqui.github.io/#command-center"><img src="assets/command-center.webp" width="100%" alt="A recording of the production dashboard with sample data: the priorities for the day, the order list, one order with its sources, and the calendar of missing reports"></a>
 
@@ -40,7 +40,7 @@ The [case studies](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/b
 | [Railway inspection reports](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#railway-inspection-reports) | Nine report formats, 192 reports in the first checked batch |
 | [WhatsApp outreach](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#whatsapp-outreach) | 4,400+ messages sent, 2,300+ delivered |
 | [Gate attendance](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#gate-attendance) | About 100 workers, 3,700+ entries and exits, 136 automated tests |
-| [Order Studio](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#order-studio) | Prepares production orders from PDFs and scans for approval |
+| [Order Studio](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#order-studio) | Complete order summaries up from 1 or 2 a day to about 10 |
 | [Document register](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#document-register) | 414 current documents, 190 automated checks |
 | [Resume screening](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#resume-screening) | 29 of 38 test resumes correct, up from 14 |
 | [Solar data](https://github.com/MOHAMMED-GHANIM-SIDDIQUI/factory-systems/blob/main/CASE-STUDIES.md#solar-data) | 75 plants, 11,097 daily records collected automatically by August 2026 |
@@ -55,7 +55,7 @@ These are the 45 most recent films I made for Birkan. They are produced in code 
 
 ## Marketing desk
 
-An internal page where Birkan's staff search 223 films, flyers and print files, and send one to a customer with a prepared WhatsApp message. The tool is private, so this is a short walkthrough of the actual screens. [See it on my portfolio](https://mohammed-ghanim-siddiqui.github.io/#marketing-desk).
+An internal page where Birkan's staff search 223 films, flyers and print files, and send one to a customer with a prepared WhatsApp message. It is shared with more than 100 employees. The tool is private, so this is a short walkthrough of the actual screens. [See it on my portfolio](https://mohammed-ghanim-siddiqui.github.io/#marketing-desk).
 
 <a href="https://mohammed-ghanim-siddiqui.github.io/#marketing-desk"><img src="assets/marketing-desk.webp" width="100%" alt="A walkthrough of the marketing desk: a search in Hinglish, three customer questions with their replies, and the full library"></a>
 
